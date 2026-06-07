@@ -1,4 +1,4 @@
-# BhuvanRayudu
+
 <p align="center">
 
 <img src="YOUR_BANNER_IMAGE_LINK"/>
